@@ -1,5 +1,5 @@
 #!name=YouTube Premium
-#!desc=Блокировка рекламы в YouTube и YouTube Music 
+#!desc=Блокировка рекламы в YouTube (Music)
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com), (PROTOCOL,UDP)),REJECT
