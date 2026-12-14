@@ -1,16 +1,8 @@
 #Analytics
 DOMAIN-KEYWORD,appsflyer,REJECT
-DOMAIN-KEYWORD,vk-analytics,REJECT
-DOMAIN-KEYWORD,metrica.yandex,REJECT
-DOMAIN-SUFFIX,app-analytics-services.com,REJECT
-DOMAIN-SUFFIX,analytics.adjust.com,REJECT
-DOMAIN-SUFFIX,stat-analytics.mediavitrina.ru,REJECT
+DOMAIN-SUFFIX,adjust.com,REJECT
 DOMAIN-SUFFIX,adj.st,REJECT
 DOMAIN-SUFFIX,adjust.world,REJECT
-
-#Ads
-DOMAIN-SUFFIX,adfstat.yandex.ru,REJECT
-
 
 #Twitch
 DOMAIN-SUFFIX,ads.twitch.tv,REJECT
@@ -21,8 +13,6 @@ DOMAIN,player.stats.live-video.net,REJECT
 
 
 #TV
-DOMAIN-SUFFIX,tns-counter.ru,REJECT
-DOMAIN-KEYWORD,yandexadexchange,REJECT
 DOMAIN-SUFFIX,digitaltarget.ru,REJECT
 DOMAIN-KEYWORD,ai-adtech,REJECT
 DOMAIN,buzzoola.com,REJECT
