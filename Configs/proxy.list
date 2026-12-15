@@ -46,6 +46,10 @@ DOMAIN-SUFFIX,cdn.cookielaw.org
 DOMAIN-SUFFIX,portal.afterpay.com
 DOMAIN-SUFFIX,cloudflare.com
 
+#Antropics
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,anthropic
+
 #Public (todo: move from)
 DOMAIN-KEYWORD,garmin
 
