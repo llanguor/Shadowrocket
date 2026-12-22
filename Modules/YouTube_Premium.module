@@ -1,5 +1,5 @@
 #!name=YouTube Premium
-#!desc=Блокировка рекламы в YouTube (Music)
+#!desc=Блокировка рекламы в YouTube
 #!author=Maasea; configuration adaptation maintained by chiypa
 # Modified: fixed arguments with upstream-style enclosing quotes; adjusted initplayback query matching.
 # Release: 2026-10-24; based on user-tested configuration; debug output disabled by default; no new device test.
