@@ -58,6 +58,11 @@ DOMAIN-KEYWORD,garmin
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,seed-translation.apple.com
+DOMAIN-SUFFIX,translation.apple.com
+DOMAIN-SUFFIX,sequoia.apple.com
+DOMAIN-SUFFIX,sequoia.cdn-apple.com
+DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com
 
 
 #Apple Music
