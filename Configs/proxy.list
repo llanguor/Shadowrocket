@@ -1,5 +1,7 @@
 #Other
 IP-CIDR,151.101.195.6/32
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,wikimedia.org
 DOMAIN-KEYWORD,taplink.bio
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,kurwa-bober.ninja
