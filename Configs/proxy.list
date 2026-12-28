@@ -1,6 +1,5 @@
 #Other
 IP-CIDR,151.101.195.6/32
-DOMAIN-SUFFIX,rud.ua
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,wikimedia.org
 DOMAIN-KEYWORD,taplink.bio
@@ -49,6 +48,8 @@ DOMAIN-SUFFIX,uniqlo.com
 DOMAIN-SUFFIX,cdn.cookielaw.org
 DOMAIN-SUFFIX,portal.afterpay.com
 DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-KEYWORD,adobe
+DOMAIN-SUFFIX,rud.ua
 
 #Antropics
 DOMAIN-KEYWORD,claude
@@ -115,6 +116,22 @@ DOMAIN-KEYWORD,kinopab
 DOMAIN-SUFFIX,doramy.club
 DOMAIN-SUFFIX,kino.watch
 DOMAIN-SUFFIX,kino.pub
+DOMAIN-KEYWORD,anilibria
+DOMAIN-KEYWORD,discord
+DOMAIN-KEYWORD,go2me
+DOMAIN-KEYWORD,kinogid
+DOMAIN-KEYWORD,kinogo
+DOMAIN-KEYWORD,kinovod
+DOMAIN-KEYWORD,lord-film
+DOMAIN-KEYWORD,lord-serial
+DOMAIN-KEYWORD,1ordfilm
+DOMAIN-KEYWORD,lordfilm
+DOMAIN-KEYWORD,lords
+DOMAIN-KEYWORD,rezka
+DOMAIN-KEYWORD,sinema2
+DOMAIN-KEYWORD,zetflix
+DOMAIN-KEYWORD,zfilm-hd
+DOMAIN-KEYWORD,serialec
 
 #Network
 DOMAIN-SUFFIX,speedtest.net
