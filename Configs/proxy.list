@@ -1,6 +1,10 @@
 #Other
 IP-CIDR,151.101.195.6/32
-#DOMAIN-SUFFIX,lanbook.com
+DOMAIN-SUFFIX,rud.ua
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,wikimedia.org
+DOMAIN-KEYWORD,taplink.bio
+DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,kurwa-bober.ninja
 DOMAIN-SUFFIX,vi3000.com
 DOMAIN-SUFFIX,cub.rip
@@ -57,6 +61,11 @@ DOMAIN-KEYWORD,garmin
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,seed-translation.apple.com
+DOMAIN-SUFFIX,translation.apple.com
+DOMAIN-SUFFIX,sequoia.apple.com
+DOMAIN-SUFFIX,sequoia.cdn-apple.com
+DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com
 
 
 #Apple Music
@@ -98,6 +107,7 @@ DOMAIN-KEYWORD,jut-su
 DOMAIN-KEYWORD,yummyani
 
 #Series
+DOMAIN-KEYWORD,doramalive
 DOMAIN-SUFFIX,chernoezerkalotv.ru
 DOMAIN-SUFFIX,zetimage.net
 DOMAIN-KEYWORD,kinopub
@@ -150,11 +160,8 @@ DOMAIN-SUFFIX,mega.co.nz
 IP-ASN,199124,no-resolve
 IP-ASN,205809,no-resolve
 
-
 #Minecraft
 DOMAIN-SUFFIX,modrinth.com
-
-#Homework
 DOMAIN-SUFFIX,x.com
 DOMAIN-KEYWORD,xhamster3
 DOMAIN-KEYWORD,phncdn
