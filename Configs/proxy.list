@@ -107,6 +107,7 @@ DOMAIN-KEYWORD,jut-su
 DOMAIN-KEYWORD,yummyani
 
 #Series
+DOMAIN-KEYWORD,doramalive
 DOMAIN-SUFFIX,chernoezerkalotv.ru
 DOMAIN-SUFFIX,zetimage.net
 DOMAIN-KEYWORD,kinopub
@@ -159,11 +160,8 @@ DOMAIN-SUFFIX,mega.co.nz
 IP-ASN,199124,no-resolve
 IP-ASN,205809,no-resolve
 
-
 #Minecraft
 DOMAIN-SUFFIX,modrinth.com
-
-#Homework
 DOMAIN-SUFFIX,x.com
 DOMAIN-KEYWORD,xhamster3
 DOMAIN-KEYWORD,phncdn
